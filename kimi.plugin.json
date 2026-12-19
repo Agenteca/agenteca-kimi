@@ -1,0 +1,31 @@
+{
+  "name": "agenteca",
+  "version": "0.1.0",
+  "description": "Search, inspect, install and update AI agent packages (skills, agents, commands, hooks, MCP servers) from the Agenteca catalog. Every change is shown as a plan before anything is written.",
+  "keywords": [
+    "agents",
+    "skills",
+    "mcp",
+    "catalog",
+    "package-manager"
+  ],
+  "author": {
+    "name": "Agenteca",
+    "url": "https://agenteca.org"
+  },
+  "homepage": "https://github.com/Agenteca/agenteca-kimi",
+  "license": "Apache-2.0",
+  "interface": {
+    "displayName": "Agenteca",
+    "shortDescription": "Search and install AI agent packages, with a plan before every change",
+    "developerName": "Agenteca",
+    "websiteURL": "https://agenteca.org"
+  },
+  "skills": "./skills/",
+  "commands": "./commands/",
+  "mcpServers": {
+    "agenteca": {
+      "url": "https://agenteca.org/mcp"
+    }
+  }
+}

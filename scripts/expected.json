@@ -1,0 +1,12 @@
+{
+  "name": "agenteca",
+  "tool": "kimi",
+  "skills": "skills",
+  "manifests": [
+    "kimi.plugin.json"
+  ],
+  "mcp": [
+    "kimi.plugin.json",
+    "url"
+  ]
+}
